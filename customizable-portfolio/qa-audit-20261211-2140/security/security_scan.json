@@ -1,0 +1,252 @@
+{
+  "generated": "2026-12-11T16:06:05+00:00",
+  "src": "/tmp/scansrc",
+  "url": "http://localhost:3000",
+  "findings": [
+    {
+      "type": "dependency",
+      "title": "npm: postcss (<=8.5.22)",
+      "severity": "HIGH",
+      "owasp": "A06:2021 Vulnerable and Outdated Components",
+      "cwe": "CWE-1104",
+      "file": "package-lock.json",
+      "line": 0,
+      "match": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output, PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments, PostCSS: incomplet",
+      "verified": false,
+      "fix": "npm audit fix"
+    },
+    {
+      "type": "dynamic",
+      "title": "Missing security header: content-security-policy",
+      "severity": "MEDIUM",
+      "owasp": "A05:2021 Security Misconfiguration",
+      "cwe": "CWE-693",
+      "file": "http://localhost:3000",
+      "line": 0,
+      "match": "",
+      "verified": true,
+      "fix": "Add a restrictive Content-Security-Policy (default-src 'self'; object-src 'none'; frame-ancestors 'none')."
+    },
+    {
+      "type": "dependency",
+      "title": "npm: @esbuild-kit/core-utils (*)",
+      "severity": "MEDIUM",
+      "owasp": "A06:2021 Vulnerable and Outdated Components",
+      "cwe": "CWE-1104",
+      "file": "package-lock.json",
+      "line": 0,
+      "match": "esbuild",
+      "verified": false,
+      "fix": "npm audit fix"
+    },
+    {
+      "type": "dependency",
+      "title": "npm: @esbuild-kit/esm-loader (*)",
+      "severity": "MEDIUM",
+      "owasp": "A06:2021 Vulnerable and Outdated Components",
+      "cwe": "CWE-1104",
+      "file": "package-lock.json",
+      "line": 0,
+      "match": "@esbuild-kit/core-utils",
+      "verified": false,
+      "fix": "npm audit fix"
+    },
+    {
+      "type": "dependency",
+      "title": "npm: drizzle-kit (0.19.0 - 1.0.0-beta.1-fd8bfcc)",
+      "severity": "MEDIUM",
+      "owasp": "A06:2021 Vulnerable and Outdated Components",
+      "cwe": "CWE-1104",
+      "file": "package-lock.json",
+      "line": 0,
+      "match": "@esbuild-kit/esm-loader",
+      "verified": false,
+      "fix": "npm audit fix"
+    },
+    {
+      "type": "dependency",
+      "title": "npm: esbuild (<=0.24.2)",
+      "severity": "MEDIUM",
+      "owasp": "A06:2021 Vulnerable and Outdated Components",
+      "cwe": "CWE-1104",
+      "file": "package-lock.json",
+      "line": 0,
+      "match": "esbuild enables any website to send any requests to the development server and read the response",
+      "verified": false,
+      "fix": "npm audit fix"
+    },
+    {
+      "type": "dependency",
+      "title": "npm: next (9.3.4-canary.0 - 16.3.0-preview.10)",
+      "severity": "MEDIUM",
+      "owasp": "A06:2021 Vulnerable and Outdated Components",
+      "cwe": "CWE-1104",
+      "file": "package-lock.json",
+      "line": 0,
+      "match": "postcss",
+      "verified": false,
+      "fix": "npm audit fix"
+    },
+    {
+      "type": "code",
+      "title": "Raw HTML sink (XSS risk)",
+      "severity": "MEDIUM",
+      "owasp": "A03:2021 Injection (XSS)",
+      "cwe": "CWE-79",
+      "file": "src/app/[username]/page.tsx",
+      "line": 61,
+      "match": "<script type=\"application/ld+json\" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, \"\\\\u003c\") }} />",
+      "verified": false,
+      "fix": "Review manually; see references/security-testing.md for the safe pattern."
+    },
+    {
+      "type": "code",
+      "title": "TLS verification disabled",
+      "severity": "MEDIUM",
+      "owasp": "A02:2021 Cryptographic Failures",
+      "cwe": "CWE-295",
+      "file": "src/db/connect.ts",
+      "line": 40,
+      "match": "ssl: process.env.DATABASE_SSL === \"true\" ? { rejectUnauthorized: false } : undefined,",
+      "verified": false,
+      "fix": "Review manually; see references/security-testing.md for the safe pattern."
+    },
+    {
+      "type": "config",
+      "title": ".env file present in project",
+      "severity": "LOW",
+      "owasp": "A05:2021 Security Misconfiguration",
+      "cwe": "CWE-538",
+      "file": ".env",
+      "line": 0,
+      "match": "",
+      "verified": false,
+      "fix": "Keep secrets out of the repo; add .env to .gitignore; commit only .env.example."
+    },
+    {
+      "type": "secret",
+      "title": "Exposed secret: DB connection string with password",
+      "severity": "LOW",
+      "owasp": "A02:2021 Cryptographic Failures / A05 Misconfiguration",
+      "cwe": "CWE-798",
+      "file": ".env.example",
+      "line": 5,
+      "match": "post****(len 31)",
+      "verified": false,
+      "fix": "Remove from source and history, rotate the credential, load from env/secret manager."
+    },
+    {
+      "type": "code",
+      "title": "Weak hash algorithm (MD5/SHA1)",
+      "severity": "LOW",
+      "owasp": "A02:2021 Cryptographic Failures",
+      "cwe": "CWE-328",
+      "file": "src/lib/storage.ts",
+      "line": 59,
+      "match": "form.append(\"signature\", createHash(\"sha1\").update(toSign).digest(\"hex\"));",
+      "verified": false,
+      "fix": "Review manually; see references/security-testing.md for the safe pattern."
+    },
+    {
+      "type": "secret",
+      "title": "Exposed secret: DB connection string with password",
+      "severity": "LOW",
+      "owasp": "A02:2021 Cryptographic Failures / A05 Misconfiguration",
+      "cwe": "CWE-798",
+      "file": "tests/e2e.sh",
+      "line": 9,
+      "match": "post****(len 31)",
+      "verified": false,
+      "fix": "Remove from source and history, rotate the credential, load from env/secret manager."
+    }
+  ],
+  "observations": {
+    "status": 200,
+    "headers": {
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "Content-Type": "text/html; charset=utf-8",
+      "Date": "Fri, 11 Dec 2026 16:06:06 GMT",
+      "Connection": "close",
+      "Transfer-Encoding": "chunked"
+    },
+    "cors": {
+      "acao": null,
+      "acac": ""
+    },
+    "exposed_paths_checked": [
+      {
+        "path": "/.git/HEAD",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/.env",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/.DS_Store",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/server-status",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/phpinfo.php",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/actuator/env",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/actuator/heapdump",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/config.json",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/backup.zip",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/.svn/entries",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/web.config",
+        "status": 404,
+        "hit": false
+      },
+      {
+        "path": "/debug",
+        "status": 404,
+        "hit": false
+      }
+    ]
+  },
+  "files_scanned": 140,
+  "summary": {
+    "CRITICAL": 0,
+    "HIGH": 1,
+    "MEDIUM": 8,
+    "LOW": 4,
+    "INFO": 0
+  }
+}

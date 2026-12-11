@@ -1,0 +1,99 @@
+
+> foliocraft@1.0.0 build
+> next build
+
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+   ▲ Next.js 15.5.29
+   - Environments: .env
+   - Experiments (use with caution):
+     · serverActions
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 15.3s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/36) ...
+   Generating static pages (9/36) 
+   Generating static pages (18/36) 
+   Generating static pages (27/36) 
+ ✓ Generating static pages (36/36)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                    12.3 kB         209 kB
+├ ƒ /_not-found                            232 B         103 kB
+├ ƒ /[username]                          1.58 kB         108 kB
+├ ƒ /[username]/projects/[slug]          1.58 kB         108 kB
+├ ƒ /api/account                           232 B         103 kB
+├ ƒ /api/account/export                    232 B         103 kB
+├ ƒ /api/account/password                  232 B         103 kB
+├ ƒ /api/account/theme                     232 B         103 kB
+├ ƒ /api/appearance                        232 B         103 kB
+├ ƒ /api/appearance/publish                232 B         103 kB
+├ ƒ /api/auth/clear                        232 B         103 kB
+├ ƒ /api/auth/forgot                       232 B         103 kB
+├ ƒ /api/auth/login                        232 B         103 kB
+├ ƒ /api/auth/logout                       232 B         103 kB
+├ ƒ /api/auth/register                     232 B         103 kB
+├ ƒ /api/auth/resend                       232 B         103 kB
+├ ƒ /api/auth/reset                        232 B         103 kB
+├ ƒ /api/certifications                    232 B         103 kB
+├ ƒ /api/certifications/[id]               232 B         103 kB
+├ ƒ /api/certifications/reorder            232 B         103 kB
+├ ƒ /api/education                         232 B         103 kB
+├ ƒ /api/education/[id]                    232 B         103 kB
+├ ƒ /api/education/reorder                 232 B         103 kB
+├ ƒ /api/experience                        232 B         103 kB
+├ ƒ /api/experience/[id]                   232 B         103 kB
+├ ƒ /api/experience/reorder                232 B         103 kB
+├ ƒ /api/files/[...key]                    232 B         103 kB
+├ ƒ /api/profile                           232 B         103 kB
+├ ƒ /api/projects                          232 B         103 kB
+├ ƒ /api/projects/[id]                     232 B         103 kB
+├ ƒ /api/projects/[id]/duplicate           232 B         103 kB
+├ ƒ /api/projects/[id]/feature             232 B         103 kB
+├ ƒ /api/projects/[id]/publish             232 B         103 kB
+├ ƒ /api/projects/reorder                  232 B         103 kB
+├ ƒ /api/skills                            232 B         103 kB
+├ ƒ /api/skills/[id]                       232 B         103 kB
+├ ƒ /api/skills/reorder                    232 B         103 kB
+├ ƒ /api/social-links                      232 B         103 kB
+├ ƒ /api/social-links/[id]                 232 B         103 kB
+├ ƒ /api/social-links/reorder              232 B         103 kB
+├ ƒ /api/upload                            232 B         103 kB
+├ ƒ /dashboard                           2.52 kB         118 kB
+├ ƒ /dashboard/appearance                8.83 kB         227 kB
+├ ƒ /dashboard/certifications              189 B         232 kB
+├ ƒ /dashboard/education                   187 B         232 kB
+├ ƒ /dashboard/experience                  188 B         232 kB
+├ ƒ /dashboard/portfolio                 3.96 kB         181 kB
+├ ƒ /dashboard/projects                  7.92 kB         196 kB
+├ ƒ /dashboard/projects/[id]               137 B         180 kB
+├ ƒ /dashboard/projects/new                137 B         180 kB
+├ ƒ /dashboard/settings                  6.99 kB         179 kB
+├ ƒ /dashboard/skills                      189 B         232 kB
+├ ƒ /dashboard/social                      188 B         232 kB
+├ ƒ /forgot-password                       191 B         175 kB
+├ ƒ /login                                 190 B         175 kB
+├ ƒ /register                              191 B         175 kB
+├ ƒ /reset-password                        191 B         175 kB
+├ ○ /robots.txt                            232 B         103 kB
+├ ƒ /sitemap.xml                           232 B         103 kB
+└ ƒ /verify-email                        1.72 kB         160 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/1255-b84741b894bb9354.js      46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js  54.2 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+ƒ Middleware                             34.1 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+build exit 0

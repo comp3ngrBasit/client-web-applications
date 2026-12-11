@@ -1,0 +1,20 @@
+{
+  "project": "FolioCraft (Customizable Portfolio)",
+  "version": "1.0.0 (package.json)",
+  "url": "http://localhost:3000 (local production build)",
+  "stack": [
+    "Next.js 15.5 (App Router) + React 19, TypeScript",
+    "Tailwind CSS, Framer Motion, dnd-kit",
+    "Drizzle ORM + PostgreSQL (embedded PGlite used for testing)",
+    "Zod validation, bcryptjs (cost 12), Nodemailer",
+    "Uploads: local disk / Cloudinary / Supabase drivers"
+  ],
+  "scope": "Whole application: auth (register, login, logout, forgot/reset, verify email), account settings, dashboard (projects, skills, experience, education, certifications, social links, appearance, settings), public portfolio and project pages, uploads and file serving, all 30+ REST endpoints, database integrity, dependencies, responsive UI, accessibility, light performance.",
+  "out_of_scope": "Production deployment, real SMTP, Cloudinary/Supabase storage, non-Chromium browsers and real mobile devices (see Not tested). No changes were made to the application source.",
+  "environment": "Copy of the project from the owner's computer, run as a production build (next build && next start) in an isolated cloud workspace with a fresh embedded PGlite database. Node 22, Chromium (Playwright). Test data only: throw-away qa-* accounts and the project's own seeded demo account.",
+  "authorization": "Requested by the application owner in chat on 2026-12-11; testing ran only against a local, disposable copy \u2014 no live or shared systems were touched.",
+  "tester": "Enterprise Application QA & Security Auditor",
+  "start": "2026-12-11 21:01 PKT",
+  "end": "2026-12-11 21:40 PKT",
+  "overview": "FolioCraft is a multi-user portfolio builder. Users register, add projects, skills, experience, education, certifications and social links, choose one of two themes with layout/accent/typography options, and publish a public portfolio at /username with SEO tags, project detail pages and view analytics. The dashboard offers drag-and-drop ordering, draft/publish workflow, live appearance preview, data export and account deletion."
+}

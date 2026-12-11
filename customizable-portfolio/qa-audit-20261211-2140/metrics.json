@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "PASS": 220,
+    "FAIL": 14,
+    "BLOCKED": 1,
+    "SKIPPED": 2,
+    "NOT TESTED": 7
+  },
+  "total": 244,
+  "executed": 234,
+  "pass_rate": 0.9401709401709402,
+  "coverage": 0.9590163934426229,
+  "sev_open": {
+    "CRITICAL": 0,
+    "HIGH": 1,
+    "MEDIUM": 7,
+    "LOW": 7,
+    "INFO": 0
+  },
+  "sev_all": {
+    "CRITICAL": 0,
+    "HIGH": 1,
+    "MEDIUM": 7,
+    "LOW": 7,
+    "INFO": 0
+  },
+  "penalty": 45,
+  "score": 51,
+  "grade": "Poor",
+  "risk": "HIGH",
+  "verdict": "NOT READY",
+  "verdict_reason": "open HIGH/CRITICAL security finding(s).",
+  "open": 15
+}

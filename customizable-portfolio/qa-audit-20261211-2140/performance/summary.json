@@ -1,0 +1,83 @@
+{
+  "scenarios": [
+    {
+      "name": "Landing page GET /",
+      "vus": 20,
+      "duration": "4.5s",
+      "requests": 300,
+      "p50_ms": 300,
+      "p95_ms": 401,
+      "p99_ms": 473,
+      "mean_ms": 295,
+      "rps": 67.4,
+      "error_rate": "0.0%",
+      "notes": ""
+    },
+    {
+      "name": "Public portfolio GET /demo",
+      "vus": 20,
+      "duration": "6.0s",
+      "requests": 300,
+      "p50_ms": 392,
+      "p95_ms": 553,
+      "p99_ms": 649,
+      "mean_ms": 396,
+      "rps": 50.3,
+      "error_rate": "0.0%",
+      "notes": ""
+    },
+    {
+      "name": "Project page",
+      "vus": 20,
+      "duration": "4.2s",
+      "requests": 300,
+      "p50_ms": 267,
+      "p95_ms": 378,
+      "p99_ms": 442,
+      "mean_ms": 280,
+      "rps": 70.6,
+      "error_rate": "0.0%",
+      "notes": ""
+    },
+    {
+      "name": "API GET /api/projects (signed in)",
+      "vus": 20,
+      "duration": "1.4s",
+      "requests": 300,
+      "p50_ms": 90,
+      "p95_ms": 127,
+      "p99_ms": 189,
+      "mean_ms": 86,
+      "rps": 219.2,
+      "error_rate": "0.0%",
+      "notes": ""
+    },
+    {
+      "name": "Dashboard GET /dashboard (signed in)",
+      "vus": 20,
+      "duration": "7.7s",
+      "requests": 300,
+      "p50_ms": 506,
+      "p95_ms": 733,
+      "p99_ms": 1019,
+      "mean_ms": 511,
+      "rps": 38.9,
+      "error_rate": "0.0%",
+      "notes": ""
+    },
+    {
+      "name": "POST /api/auth/login (bcrypt cost 12)",
+      "vus": 5,
+      "duration": "11.7s",
+      "requests": 40,
+      "p50_ms": 1363,
+      "p95_ms": 1959,
+      "p99_ms": 2121,
+      "mean_ms": 1420,
+      "rps": 3.4,
+      "error_rate": "0.0%",
+      "notes": "Small sample; CPU-bound by design"
+    }
+  ],
+  "environment": "Local production build (next start) + embedded PGlite on a 2-vCPU container; load generator on the same host. Indicative only."
+}

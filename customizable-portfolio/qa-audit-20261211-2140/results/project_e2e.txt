@@ -1,0 +1,101 @@
+== Auth
+  ✓ register
+  ✓ duplicate rejected
+  ✓ dashboard needs auth
+  ✓ dashboard with session
+  ✓ wrong password
+  ✓ login (case-insensitive email)
+  ✓ logout
+  ✓ session revoked after logout
+  ✓ cross-origin write blocked
+== Uploads
+  ✓ upload avatar
+  ✓ upload gallery
+  ✓ disguised SVG rejected
+  ✓ uploaded file served
+  ✓ path traversal blocked
+== Profile
+  ✓ save profile
+  ✓ profile validation
+== Projects
+  ✓ create project
+  ✓ project validation
+  ✓ project url validation
+  ✓ unique slug
+  ✓ duplicate project
+  ✓ duplicate keeps images
+  ✓ edit project
+  ✓ delete project
+  ✓ publish
+  ✓ unpublish
+  ✓ feature toggle
+  ✓ reorder
+  ✓ search by technology
+  ✓ filter drafts
+== Skills / experience / education / certs / social
+  ✓ skills created
+  ✓ skill validation
+  ✓ experience current clears end date
+  ✓ experience date validation
+  ✓ education
+  ✓ certification
+  ✓ social url validation
+  ✓ edit skill
+== Isolation (second user cannot touch first user's data)
+  ✓ read other's project
+  ✓ edit other's project
+  ✓ delete other's project
+  ✓ publish other's project
+  ✓ duplicate other's project
+  ✓ edit other's skill
+  ✓ delete other's skill
+  ✓ reorder other's projects ignored
+  ✓ lists are user-scoped
+== Publishing & public portfolio
+  ✓ private portfolio is 404 to visitors
+  ✓ owner sees private notice
+  ✓ preview hidden from others
+  ✓ owner preview works
+  ✓ save draft appearance
+  ✓ appearance validation
+  ✓ publish portfolio
+  ✓ public page renders name
+  ✓ published project listed
+  ✓ draft project hidden
+  ✓ light theme applied
+  ✓ SEO title
+  ✓ JSON-LD
+  ✓ project detail page
+  ✓ detail: problem/solution
+  ✓ detail: next project nav
+  ✓ draft project page hidden
+  ✓ draft visible in owner preview
+  ✓ unpublished appearance not live
+  ✓ draft appearance in preview
+  ✓ make private
+  ✓ private again
+  ✓ views recorded
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+  ✗ view rows (bots/owner excluded, deduped) :: 
+  ✓ sitemap lists portfolio
+== Account
+  ✓ change password needs current
+  ✓ change password
+  ✓ login with new password
+  ✓ export data
+  ✓ username clash
+== Forgot / reset password
+  ✓ reset password
+  ✓ reset token single-use
+  ✓ old sessions revoked on reset
+  ✓ forgot doesn't reveal accounts
+== Email verification
+  ✓ verify email
+  ✓ verify token single-use
+== Delete account (intruder)
+  ✓ delete account
+  ✓ deleted user's portfolio gone
+
+USER=demo14547
+PASSED 84  FAILED 1
