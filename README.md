@@ -76,4 +76,4 @@ A full-stack SaaS app that lets anyone build a professional portfolio without co
 - **Public portfolio and project pages.** SEO-ready, with view analytics.
 - **Tested.** An 85-check end-to-end API test suite, including checks that users can't access each other's data.
 
-See [`customizable-portfolio/README.md`](./customizable-portfolio/README.md) for setup and deployment.
+See [`customizable-portfolio/README.md`](./customizable-portfolio/README.md) for setup and deployment, and the [User Guide](./customizable-portfolio/USER_GUIDE.md) for how to use every feature.

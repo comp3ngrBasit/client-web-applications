@@ -7,6 +7,8 @@ A portfolio builder. People sign up, add their projects, skills, experience, edu
 - **Appearance editor**: you choose theme, layout (Spotlight / Split / Minimal), grid or list projects, accent color (from a fixed set per theme), typeface pairing, section order and section visibility. A live preview shows the result at desktop, tablet or mobile width. The draft saves automatically and only goes live when you publish.
 - **Public portfolio and project pages**: server-rendered for SEO, with Open Graph and Twitter tags, JSON-LD and a sitemap. They have previous/next project navigation, track views, and offer an owner-only `?preview=1` mode that includes drafts.
 
+> **New here?** The [User Guide](./USER_GUIDE.md) explains every feature for people using FolioCraft, from creating an account to publishing and sharing a portfolio.
+
 ## Stack
 
 Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS · Framer Motion · Lucide · dnd-kit · **Drizzle ORM** + PostgreSQL · Zod · bcrypt
